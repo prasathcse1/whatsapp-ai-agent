@@ -21,6 +21,8 @@ import {
   CheckCircle2,
   Trash2,
   ChevronRight,
+  MessageSquareText,
+  ArrowUp,
 } from "lucide-react";
 import {
   ResponsiveContainer,
@@ -45,6 +47,7 @@ const pages = [
   "Simulator",
   "Performance Lab",
   "Settings",
+  "Company Chat",
 ];
 const icons = [
   LayoutDashboard,
@@ -57,6 +60,7 @@ const icons = [
   MessagesSquare,
   Activity,
   Settings,
+  MessageSquareText,
 ];
 const stages = [
   "New",
@@ -419,6 +423,68 @@ function Overview({ d, seed, go }) {
     </>
   );
 }
+function CompanyChat({ d }) {
+  const [turns, setTurns] = state<{question: string; reply?: string; source?: string}[]>([]);
+  const [draft, setDraft] = state("");
+  const [pending, setPending] = state(false);
+  const log = useRef<HTMLDivElement>(null);
+  const input = useRef<HTMLTextAreaElement>(null);
+  const faqs = d.knowledge.filter(x => x.enabled);
+  const appliances = faqs.some(x => x.category === "Appliances");
+  const starters = appliances ? ["How do I choose a fridge?", "Front load vs top load?", "What about delivery?"]
+    : faqs.length ? faqs.slice(0, 3).map(f => f.question.slice(0, 120))
+    : ["What products do you offer?", "What are your opening hours?", "How can I contact you?"];
+  effect(() => {
+    if (log.current) log.current.scrollTop = log.current.scrollHeight;
+  }, [turns]);
+  async function ask(value: string) {
+    const question = value.trim();
+    if (!question || pending) return;
+    const history = turns.slice(-49);
+    setPending(true);
+    setDraft("");
+    setTurns([...history, {question}]);
+    try {
+      const {reply, source} = await api("company-chat", {
+        workspace: d.b, text: question, previous: history.at(-1)?.question || ""
+      });
+      setTurns([...history, {question, reply, source}]);
+    } catch (error) {
+      setTurns([...history, {question, reply: error.message, source: "Request failed"}]);
+      setDraft(question);
+    } finally {
+      setPending(false);
+      input.current?.focus();
+    }
+  }
+  return <section className="company-chat">
+    <div className="cc-bar">
+      <div className="cc-icon"><Bot /></div>
+      <div><strong>{d.profile.business}</strong><small>{appliances ? "Electrical appliances" : d.profile.industry || "Company assistant"} · {faqs.length} active FAQs</small></div>
+      <button className="light" disabled={pending} onClick={() => {setTurns([]);setDraft("");input.current?.focus()}}><Plus/>New chat</button>
+    </div>
+    <div ref={log} role="log" aria-label="Company conversation" className="cc-log">
+      {!turns.length && <div className="cc-welcome">
+        <div className="cc-icon"><MessageSquareText /></div>
+        <h2>What would you like to know?</h2>
+        <p>Ask about {appliances ? "appliances, features or store policies" : d.profile.business}. General advice is labelled separately.</p>
+        {starters.map((q,i) => <button key={i} onClick={() => ask(q)}>{q}<ArrowUpRight /></button>)}
+      </div>}
+      {turns.map((turn,i) => <div key={i} className="cc-turn">
+        <div>{turn.question}</div>
+        <div>{turn.reply || "Checking your question…"}{turn.source && <small>{turn.source}</small>}</div>
+      </div>)}
+    </div>
+    <form onSubmit={e => {e.preventDefault();ask(draft)}}>
+      <textarea ref={input} aria-label="Ask a question" placeholder="Ask a question…" rows={2} maxLength={3000}
+        value={draft} onChange={e => setDraft(e.target.value)}
+        onKeyDown={e => {if (e.key==="Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {e.preventDefault();ask(draft)}}}/>
+      <button aria-label="Send question" disabled={pending || !draft.trim()}><ArrowUp /></button>
+    </form>
+    <small>Private preview · No messages sent to customers. Leaving this page clears the chat.</small>
+  </section>;
+}
+
 function App() {
   let [d, D] = state<any>(),
     [page, P] = state(0),
@@ -783,6 +849,10 @@ function App() {
           value={d.b}
           onChange={async (e) => {
             await api("switch/" + e.target.value, {});
+            if (page === 10) {
+              await load();
+              return;
+            }
             location.reload();
           }}
         >
@@ -793,7 +863,8 @@ function App() {
           ))}
         </select>
         <small>WORKSPACE</small>
-        {pages.map((a, i) => {
+        {[0, 10, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => {
+          const a = pages[i];
           let Icon = icons[i];
           return (
             <button
@@ -850,6 +921,7 @@ function App() {
                     "Test WhatsApp messages locally",
                     "Measure active sessions through the inbound API",
                     "Business details and developer settings",
+                    "Ask your company's local assistant",
                   ][page]
                 }
               </p>
@@ -872,6 +944,7 @@ function App() {
             )}
           </div>
           {page === 0 && <Overview d={d} seed={seed} go={go} />}
+          {page === 10 && <CompanyChat key={d.b} d={d} />}
           {[1, 7].includes(page) && chat}
           {[2, 9].includes(page) && (
             <div className="pair">

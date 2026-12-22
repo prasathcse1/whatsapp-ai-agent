@@ -1,0 +1,614 @@
+[
+  {
+    "category": "Mobile",
+    "keys": "smartphone,phone,mobile,android,iphone,5g phone",
+    "question": "How do I choose smartphone / phone / mobile / android / iphone / 5g phone?",
+    "answer": "Compare software support, storage, camera quality and battery life. What is your budget and do you prefer Android or iOS?"
+  },
+  {
+    "category": "Mobile",
+    "keys": "feature phone,keypad phone,basic phone",
+    "question": "How do I choose feature phone / keypad phone / basic phone?",
+    "answer": "Check call quality, keypad size, charging port, language support and carrier compatibility."
+  },
+  {
+    "category": "Mobile",
+    "keys": "foldable phone,flip phone",
+    "question": "How do I choose foldable phone / flip phone?",
+    "answer": "Check hinge warranty, repair costs, external display usability and folded thickness."
+  },
+  {
+    "category": "Mobile",
+    "keys": "tablet,ipad",
+    "question": "How do I choose tablet / ipad?",
+    "answer": "Compare screen size, pen support, storage and Wi-Fi versus cellular connectivity. Will you use it for study, drawing or work?"
+  },
+  {
+    "category": "Mobile",
+    "keys": "e reader,kindle,ebook reader",
+    "question": "How do I choose e reader / kindle / ebook reader?",
+    "answer": "Check supported book formats, front lighting, screen size and library access."
+  },
+  {
+    "category": "Mobile",
+    "keys": "smartwatch,smart watch,apple watch",
+    "question": "How do I choose smartwatch / smart watch / apple watch?",
+    "answer": "Check phone compatibility, battery life, display readability and whether cellular service is required."
+  },
+  {
+    "category": "Mobile",
+    "keys": "fitness band,fitness tracker,smart ring",
+    "question": "How do I choose fitness band / fitness tracker / smart ring?",
+    "answer": "Compare sizing, battery life, app compatibility and subscription costs."
+  },
+  {
+    "category": "Mobile",
+    "keys": "power bank,powerbank",
+    "question": "How do I choose power bank / powerbank?",
+    "answer": "Check USB output wattage, charging protocols and capacity. What device will you charge?"
+  },
+  {
+    "category": "Mobile",
+    "keys": "phone charger,fast charger,usb charger,wall charger",
+    "question": "How do I choose phone charger / fast charger / usb charger / wall charger?",
+    "answer": "Match the device charging protocol, connector and rated wattage. Check whether the cable is included."
+  },
+  {
+    "category": "Mobile",
+    "keys": "wireless charger,magsafe",
+    "question": "How do I choose wireless charger / magsafe?",
+    "answer": "Verify the exact device and case support the charging standard and alignment system."
+  },
+  {
+    "category": "Mobile",
+    "keys": "usb cable,type c cable,usb c cable,lightning cable",
+    "question": "How do I choose usb cable / type c cable / usb c cable / lightning cable?",
+    "answer": "Check both connector ends, charging wattage, data speed and video support."
+  },
+  {
+    "category": "Mobile",
+    "keys": "phone case,screen protector,tempered glass",
+    "question": "How do I choose phone case / screen protector / tempered glass?",
+    "answer": "Use the exact phone model and generation to match camera cutouts and screen size."
+  },
+  {
+    "category": "Computing",
+    "keys": "laptop,notebook,macbook",
+    "question": "How do I choose laptop / notebook / macbook?",
+    "answer": "For everyday work compare RAM, SSD capacity, keyboard, battery life and weight. Which apps do you use?"
+  },
+  {
+    "category": "Computing",
+    "keys": "gaming laptop",
+    "question": "How do I choose gaming laptop?",
+    "answer": "Compare graphics chip power limits, cooling, screen refresh rate and upgradeable memory."
+  },
+  {
+    "category": "Computing",
+    "keys": "desktop,desktop pc,mini pc,imac",
+    "question": "How do I choose desktop / desktop pc / mini pc / imac?",
+    "answer": "Compare processor, graphics, memory expansion, ports and whether a monitor is included."
+  },
+  {
+    "category": "Computing",
+    "keys": "monitor,computer display",
+    "question": "How do I choose monitor / computer display?",
+    "answer": "Compare resolution, size, refresh rate, colour accuracy and video inputs."
+  },
+  {
+    "category": "Computing",
+    "keys": "processor,cpu",
+    "question": "How do I choose processor / cpu?",
+    "answer": "Match the motherboard socket and supported BIOS. Compare performance for your intended software."
+  },
+  {
+    "category": "Computing",
+    "keys": "graphics card,gpu",
+    "question": "How do I choose graphics card / gpu?",
+    "answer": "Check graphics memory, case clearance, power requirements and display outputs."
+  },
+  {
+    "category": "Computing",
+    "keys": "motherboard",
+    "question": "How do I choose motherboard?",
+    "answer": "Verify CPU support, memory generation, case size and expansion slots."
+  },
+  {
+    "category": "Computing",
+    "keys": "ram,memory upgrade",
+    "question": "How do I choose ram / memory upgrade?",
+    "answer": "Check supported DDR generation, slot count, maximum capacity and whether memory is soldered."
+  },
+  {
+    "category": "Computing",
+    "keys": "ssd,solid state drive",
+    "question": "How do I choose ssd / solid state drive?",
+    "answer": "Check SATA versus NVMe support, physical size, capacity and warranty."
+  },
+  {
+    "category": "Computing",
+    "keys": "hard disk,hard drive,hdd",
+    "question": "How do I choose hard disk / hard drive / hdd?",
+    "answer": "Compare storage capacity, transfer interface and backup needs. Keep a separate backup of important data."
+  },
+  {
+    "category": "Computing",
+    "keys": "pen drive,flash drive,memory card,microsd",
+    "question": "How do I choose pen drive / flash drive / memory card / microsd?",
+    "answer": "Check capacity, connector and sustained write speed for video or large files."
+  },
+  {
+    "category": "Computing",
+    "keys": "keyboard,mechanical keyboard",
+    "question": "How do I choose keyboard / mechanical keyboard?",
+    "answer": "Compare layout, switch feel, noise level, connectivity and backlighting."
+  },
+  {
+    "category": "Computing",
+    "keys": "mouse,trackball",
+    "question": "How do I choose mouse / trackball?",
+    "answer": "Check grip comfort, hand size, tracking and wired versus wireless use."
+  },
+  {
+    "category": "Computing",
+    "keys": "webcam",
+    "question": "How do I choose webcam?",
+    "answer": "Compare low-light video, autofocus, microphone quality and privacy shutter."
+  },
+  {
+    "category": "Computing",
+    "keys": "printer,ink tank,laser printer",
+    "question": "How do I choose printer / ink tank / laser printer?",
+    "answer": "Compare monthly print volume, cost per page, colour needs and duplex printing."
+  },
+  {
+    "category": "Computing",
+    "keys": "scanner",
+    "question": "How do I choose scanner?",
+    "answer": "Check document feeder capacity, double-sided scanning and supported paper sizes."
+  },
+  {
+    "category": "Computing",
+    "keys": "usb hub,docking station",
+    "question": "How do I choose usb hub / docking station?",
+    "answer": "Confirm the host port supports the required displays, charging and data speeds."
+  },
+  {
+    "category": "Audio",
+    "keys": "earbuds,earphones,tws,airpods,airdopes",
+    "question": "How do I choose earbuds / earphones / tws / airpods / airdopes?",
+    "answer": "Compare fit, call quality, battery life with the case and noise cancellation."
+  },
+  {
+    "category": "Audio",
+    "keys": "headphones,headset,neckband",
+    "question": "How do I choose headphones / headset / neckband?",
+    "answer": "Compare comfort, microphone quality, noise cancellation and wired audio support."
+  },
+  {
+    "category": "Audio",
+    "keys": "bluetooth speaker,portable speaker,speaker",
+    "question": "How do I choose bluetooth speaker / portable speaker / speaker?",
+    "answer": "Compare bass, clarity, battery life and water resistance for your listening space."
+  },
+  {
+    "category": "Audio",
+    "keys": "soundbar,home theatre,home theater",
+    "question": "How do I choose soundbar / home theatre / home theater?",
+    "answer": "Check TV audio outputs, HDMI ARC support, room size and subwoofer space."
+  },
+  {
+    "category": "Audio",
+    "keys": "microphone,mic",
+    "question": "How do I choose microphone / mic?",
+    "answer": "Choose USB for a simple computer setup or check interface requirements for XLR microphones."
+  },
+  {
+    "category": "Audio",
+    "keys": "projector",
+    "question": "How do I choose projector?",
+    "answer": "Measure projection distance and compare brightness, native resolution and connection options."
+  },
+  {
+    "category": "Audio",
+    "keys": "streaming stick,fire tv,android tv box",
+    "question": "How do I choose streaming stick / fire tv / android tv box?",
+    "answer": "Check HDMI availability, supported apps, resolution and subscription costs."
+  },
+  {
+    "category": "Audio",
+    "keys": "oled tv,qled tv,mini led tv",
+    "question": "How do I choose oled tv / qled tv / mini led tv?",
+    "answer": "Compare room brightness, viewing angles, screen reflections and contrast. Check the exact model rather than the label alone."
+  },
+  {
+    "category": "Gaming",
+    "keys": "playstation,ps5,xbox,nintendo switch,game console,gaming console",
+    "question": "How do I choose playstation / ps5 / xbox / nintendo switch / game console / gaming console?",
+    "answer": "Choose by exclusive games, online subscriptions, storage and whether you need a disc drive."
+  },
+  {
+    "category": "Gaming",
+    "keys": "controller,gamepad,joystick",
+    "question": "How do I choose controller / gamepad / joystick?",
+    "answer": "Confirm compatibility with the exact console, computer or phone and your preferred games."
+  },
+  {
+    "category": "Gaming",
+    "keys": "vr headset,virtual reality",
+    "question": "How do I choose vr headset / virtual reality?",
+    "answer": "Check standalone versus PC operation, game library and available play space."
+  },
+  {
+    "category": "Imaging",
+    "keys": "camera,dslr,mirrorless camera",
+    "question": "How do I choose camera / dslr / mirrorless camera?",
+    "answer": "Compare lens selection, autofocus, low-light use and video features. What do you photograph?"
+  },
+  {
+    "category": "Imaging",
+    "keys": "action camera,dash cam,dashcam",
+    "question": "How do I choose action camera / dash cam / dashcam?",
+    "answer": "Compare stabilization or loop recording, mounting options and memory card requirements."
+  },
+  {
+    "category": "Imaging",
+    "keys": "camera lens,tripod,gimbal",
+    "question": "How do I choose camera lens / tripod / gimbal?",
+    "answer": "Check mount compatibility, weight limits and the equipment you plan to use."
+  },
+  {
+    "category": "Imaging",
+    "keys": "drone",
+    "question": "How do I choose drone?",
+    "answer": "Compare battery time, camera stabilization and spare parts. Check local flight rules before use."
+  },
+  {
+    "category": "Network",
+    "keys": "router,wifi router,wi fi router",
+    "question": "How do I choose router / wifi router / wi fi router?",
+    "answer": "Check internet speed, coverage area, device count and WAN port speed."
+  },
+  {
+    "category": "Network",
+    "keys": "mesh wifi,wifi extender,range extender",
+    "question": "How do I choose mesh wifi / wifi extender / range extender?",
+    "answer": "Mesh systems coordinate multiple access points. Compare wired backhaul support and coverage in each room."
+  },
+  {
+    "category": "Network",
+    "keys": "network switch,ethernet switch,lan cable",
+    "question": "How do I choose network switch / ethernet switch / lan cable?",
+    "answer": "Compare port speeds, device count, cable length and power over Ethernet requirements."
+  },
+  {
+    "category": "Network",
+    "keys": "modem,hotspot,dongle",
+    "question": "How do I choose modem / hotspot / dongle?",
+    "answer": "Confirm provider compatibility, supported bands and whether you need a SIM or wired broadband connection."
+  },
+  {
+    "category": "Smart home",
+    "keys": "cctv,security camera,ip camera",
+    "question": "How do I choose cctv / security camera / ip camera?",
+    "answer": "Check indoor or outdoor rating, night vision, recording storage and privacy settings."
+  },
+  {
+    "category": "Smart home",
+    "keys": "video doorbell,smart lock",
+    "question": "How do I choose video doorbell / smart lock?",
+    "answer": "Check mounting, power, connectivity, offline access and subscription requirements."
+  },
+  {
+    "category": "Smart home",
+    "keys": "smart plug,smart bulb,smart switch",
+    "question": "How do I choose smart plug / smart bulb / smart switch?",
+    "answer": "Check hub requirements, voice assistant support and the appliance rating with a qualified installer."
+  },
+  {
+    "category": "Smart home",
+    "keys": "smart speaker,alexa,echo dot",
+    "question": "How do I choose smart speaker / alexa / echo dot?",
+    "answer": "Compare supported languages, privacy controls, music services and connected devices."
+  },
+  {
+    "category": "Appliance guide",
+    "keys": "air purifier",
+    "question": "How do I choose air purifier?",
+    "answer": "Compare clean air delivery rate for the room, noise and replacement filter availability."
+  },
+  {
+    "category": "Appliance guide",
+    "keys": "dehumidifier,humidifier",
+    "question": "How do I choose dehumidifier / humidifier?",
+    "answer": "Choose according to whether you need to remove or add moisture. Compare room coverage and cleaning requirements."
+  },
+  {
+    "category": "Appliance guide",
+    "keys": "robot vacuum,robot mop",
+    "question": "How do I choose robot vacuum / robot mop?",
+    "answer": "Compare obstacle detection, floor compatibility, maintenance and spare parts."
+  },
+  {
+    "category": "Appliance guide",
+    "keys": "dryer,tumble dryer",
+    "question": "How do I choose dryer / tumble dryer?",
+    "answer": "Check laundry capacity, venting requirements, energy use and stacking compatibility."
+  },
+  {
+    "category": "Appliance guide",
+    "keys": "deep freezer,chest freezer",
+    "question": "How do I choose deep freezer / chest freezer?",
+    "answer": "Compare usable volume, access, clearance and temperature controls."
+  },
+  {
+    "category": "Appliance guide",
+    "keys": "kitchen chimney,range hood",
+    "question": "How do I choose kitchen chimney / range hood?",
+    "answer": "Match the hob width, ducting options and cleaning needs with an installer."
+  },
+  {
+    "category": "Appliance guide",
+    "keys": "blender,juicer,food processor",
+    "question": "How do I choose blender / juicer / food processor?",
+    "answer": "Choose by the ingredients you prepare, jar capacity and cleanup effort."
+  },
+  {
+    "category": "Appliance guide",
+    "keys": "coffee maker,espresso machine",
+    "question": "How do I choose coffee maker / espresso machine?",
+    "answer": "Compare brewing method, grind requirements and cleaning effort."
+  },
+  {
+    "category": "Appliance guide",
+    "keys": "toaster,sandwich maker",
+    "question": "How do I choose toaster / sandwich maker?",
+    "answer": "Check slice size, browning control and removable cleaning trays."
+  },
+  {
+    "category": "Appliance guide",
+    "keys": "sewing machine",
+    "question": "How do I choose sewing machine?",
+    "answer": "Compare stitch options, fabric thickness support and local servicing."
+  },
+  {
+    "category": "Appliance guide",
+    "keys": "room heater",
+    "question": "How do I choose room heater?",
+    "answer": "Compare room coverage and safety features. Confirm electrical suitability with a professional."
+  },
+  {
+    "category": "Personal care",
+    "keys": "hair dryer,hair straightener,curling iron",
+    "question": "How do I choose hair dryer / hair straightener / curling iron?",
+    "answer": "Compare heat settings, attachments and weight."
+  },
+  {
+    "category": "Personal care",
+    "keys": "trimmer,shaver,epilator",
+    "question": "How do I choose trimmer / shaver / epilator?",
+    "answer": "Check cutting lengths, washable parts, charging time and replacement heads."
+  },
+  {
+    "category": "Personal care",
+    "keys": "electric toothbrush",
+    "question": "How do I choose electric toothbrush?",
+    "answer": "Compare replacement brush cost, pressure sensor and cleaning modes."
+  },
+  {
+    "category": "Power",
+    "keys": "solar panel,solar inverter",
+    "question": "How do I choose solar panel / solar inverter?",
+    "answer": "Ask a qualified installer to assess energy use, roof space and backup needs."
+  },
+  {
+    "category": "Power",
+    "keys": "stabilizer,stabiliser",
+    "question": "How do I choose stabilizer / stabiliser?",
+    "answer": "Check the exact appliance specifications and supply conditions with a qualified installer."
+  },
+  {
+    "category": "Power",
+    "keys": "ups,home inverter,inverter battery",
+    "question": "How do I choose ups / home inverter / inverter battery?",
+    "answer": "List your devices and desired backup duration for a qualified installer to check load and compatibility."
+  },
+  {
+    "category": "Power",
+    "keys": "rechargeable battery,battery charger",
+    "question": "How do I choose rechargeable battery / battery charger?",
+    "answer": "Check battery chemistry, dimensions and charger compatibility before purchase."
+  },
+  {
+    "category": "Power",
+    "keys": "emergency light,torch,flashlight",
+    "question": "How do I choose emergency light / torch / flashlight?",
+    "answer": "Compare runtime, beam pattern, charging type and replacement battery availability."
+  },
+  {
+    "category": "Automotive",
+    "keys": "car charger,car stereo,android auto,carplay",
+    "question": "How do I choose car charger / car stereo / android auto / carplay?",
+    "answer": "Check the exact vehicle model, dashboard fit and phone compatibility."
+  },
+  {
+    "category": "Office",
+    "keys": "barcode scanner,pos machine,receipt printer",
+    "question": "How do I choose barcode scanner / pos machine / receipt printer?",
+    "answer": "Check billing software support, connectivity and required paper or barcode formats."
+  },
+  {
+    "category": "Hobby",
+    "keys": "arduino,raspberry pi,microcontroller,sensor kit",
+    "question": "How do I choose arduino / raspberry pi / microcontroller / sensor kit?",
+    "answer": "Choose by programming experience, operating system needs and compatible accessories."
+  },
+  {
+    "category": "India price reference",
+    "keys": "iphone 16",
+    "question": "What is the India reference price for iPhone 16?",
+    "answer": "iPhone 16 — ₹89,900 listed by Apple India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.apple.com/in/shop/buy-iphone"
+  },
+  {
+    "category": "India price reference",
+    "keys": "iphone 17",
+    "question": "What is the India reference price for iPhone 17?",
+    "answer": "iPhone 17 — ₹99,900 listed by Apple India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.apple.com/in/shop/buy-iphone"
+  },
+  {
+    "category": "India price reference",
+    "keys": "iphone 17e",
+    "question": "What is the India reference price for iPhone 17e?",
+    "answer": "iPhone 17e — ₹79,900 listed by Apple India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.apple.com/in/shop/buy-iphone"
+  },
+  {
+    "category": "India price reference",
+    "keys": "iphone air",
+    "question": "What is the India reference price for iPhone Air?",
+    "answer": "iPhone Air — ₹1,49,900 listed by Apple India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.apple.com/in/shop/buy-iphone"
+  },
+  {
+    "category": "India price reference",
+    "keys": "macbook neo",
+    "question": "What is the India reference price for MacBook Neo?",
+    "answer": "MacBook Neo — ₹79,900 listed by Apple India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.apple.com/in/shop/buy-mac"
+  },
+  {
+    "category": "India price reference",
+    "keys": "macbook air",
+    "question": "What is the India reference price for MacBook Air?",
+    "answer": "MacBook Air — ₹1,49,900 listed by Apple India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.apple.com/in/shop/buy-mac"
+  },
+  {
+    "category": "India price reference",
+    "keys": "mac mini",
+    "question": "What is the India reference price for Mac mini?",
+    "answer": "Mac mini — ₹99,900 listed by Apple India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.apple.com/in/shop/buy-mac"
+  },
+  {
+    "category": "India price reference",
+    "keys": "imac",
+    "question": "What is the India reference price for iMac?",
+    "answer": "iMac — ₹1,74,900 listed by Apple India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.apple.com/in/shop/buy-mac"
+  },
+  {
+    "category": "India price reference",
+    "keys": "ipad",
+    "question": "What is the India reference price for iPad?",
+    "answer": "iPad — ₹49,900 listed by Apple India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.apple.com/in/shop/buy-ipad"
+  },
+  {
+    "category": "India price reference",
+    "keys": "ipad air",
+    "question": "What is the India reference price for iPad Air?",
+    "answer": "iPad Air — ₹89,900 listed by Apple India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.apple.com/in/shop/buy-ipad"
+  },
+  {
+    "category": "India price reference",
+    "keys": "ipad mini",
+    "question": "What is the India reference price for iPad mini?",
+    "answer": "iPad mini — ₹82,900 listed by Apple India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.apple.com/in/shop/buy-ipad"
+  },
+  {
+    "category": "India price reference",
+    "keys": "ipad pro",
+    "question": "What is the India reference price for iPad Pro?",
+    "answer": "iPad Pro — ₹1,39,900 listed by Apple India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.apple.com/in/shop/buy-ipad"
+  },
+  {
+    "category": "India price reference",
+    "keys": "apple watch se 3",
+    "question": "What is the India reference price for Apple Watch SE 3?",
+    "answer": "Apple Watch SE 3 — ₹29,900 listed by Apple India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.apple.com/in/shop/buy-watch"
+  },
+  {
+    "category": "India price reference",
+    "keys": "airdopes alpha",
+    "question": "What is the India reference price for boAt Airdopes Alpha?",
+    "answer": "boAt Airdopes Alpha — ₹999 listed by boAt India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.boat-lifestyle.com/collections/true-wireless-earbuds"
+  },
+  {
+    "category": "India price reference",
+    "keys": "airdopes 161",
+    "question": "What is the India reference price for boAt Airdopes 161?",
+    "answer": "boAt Airdopes 161 — ₹1,099 listed by boAt India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.boat-lifestyle.com/collections/true-wireless-earbuds"
+  },
+  {
+    "category": "India price reference",
+    "keys": "airdopes 181 pro",
+    "question": "What is the India reference price for boAt Airdopes 181 Pro?",
+    "answer": "boAt Airdopes 181 Pro — ₹1,499 listed by boAt India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.boat-lifestyle.com/collections/true-wireless-earbuds"
+  },
+  {
+    "category": "India price reference",
+    "keys": "airdopes 311 pro",
+    "question": "What is the India reference price for boAt Airdopes 311 Pro?",
+    "answer": "boAt Airdopes 311 Pro — ₹799 listed by boAt India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.boat-lifestyle.com/collections/true-wireless-earbuds"
+  },
+  {
+    "category": "India price reference",
+    "keys": "airdopes 219",
+    "question": "What is the India reference price for boAt Airdopes 219?",
+    "answer": "boAt Airdopes 219 — ₹999 listed by boAt India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.boat-lifestyle.com/collections/true-wireless-earbuds"
+  },
+  {
+    "category": "India price reference",
+    "keys": "nirvana crystl",
+    "question": "What is the India reference price for boAt Nirvana Crystl?",
+    "answer": "boAt Nirvana Crystl — ₹2,049 listed by boAt India (checked 22 Dec 2026). This is a snapshot, not our shop quote or stock confirmation. Recheck the exact version at https://www.boat-lifestyle.com/collections/true-wireless-earbuds"
+  },
+  {
+    "category": "India market",
+    "keys": "samsung galaxy,galaxy s26,samsung phone,samsung mobile",
+    "question": "Where can I check samsung galaxy models in India?",
+    "answer": "Samsung India lists Galaxy S26, S26+ and S26 Ultra. Verify today's price and variants at https://www.samsung.com/in/smartphones/ . Store inventory is separate."
+  },
+  {
+    "category": "India market",
+    "keys": "samsung fridge,samsung refrigerator",
+    "question": "Where can I check samsung fridge models in India?",
+    "answer": "Samsung India shows 215 L single-door, 396 L double-door and 653 L side-by-side options. Verify today's price and variants at https://www.samsung.com/in/refrigerators/ . Store inventory is separate."
+  },
+  {
+    "category": "India market",
+    "keys": "samsung washing machine,samsung washer",
+    "question": "Where can I check samsung washing machine models in India?",
+    "answer": "Samsung India shows 8 kg top-load and 9 kg front-load washers. Verify today's price and variants at https://www.samsung.com/in/washers-and-dryers/ . Store inventory is separate."
+  },
+  {
+    "category": "India market",
+    "keys": "samsung tv,samsung television",
+    "question": "Where can I check samsung tv models in India?",
+    "answer": "Check Samsung India for OLED and Neo QLED TVs. Verify today's price and variants at https://www.samsung.com/in/tvs/ . Store inventory is separate."
+  },
+  {
+    "category": "India market",
+    "keys": "lg ac,lg air conditioner",
+    "question": "Where can I check lg ac models in India?",
+    "answer": "Compare LG India air conditioners by capacity and energy rating. Verify today's price and variants at https://www.lg.com/in/air-conditioners/ . Store inventory is separate."
+  },
+  {
+    "category": "India market",
+    "keys": "sony headphones,sony earbuds,wh 1000xm6,wf 1000xm6",
+    "question": "Where can I check sony headphones models in India?",
+    "answer": "Sony India lists WH-1000XM6 headphones and WF-1000XM6 earbuds. Verify today's price and variants at https://www.sony.co.in/headphones . Store inventory is separate."
+  },
+  {
+    "category": "India market",
+    "keys": "dyson vacuum,dyson v16",
+    "question": "Where can I check dyson vacuum models in India?",
+    "answer": "Dyson India lists the V16 Piston Animal vacuum. Verify today's price and variants at https://www.dyson.in/vacuum-cleaners . Store inventory is separate."
+  },
+  {
+    "category": "India market",
+    "keys": "boat earbuds,boat earphones",
+    "question": "Where can I check boat earbuds models in India?",
+    "answer": "Compare boAt Airdopes Alpha, 161 and 181 Pro. Verify today's price and variants at https://www.boat-lifestyle.com/collections/true-wireless-earbuds . Store inventory is separate."
+  },
+  {
+    "category": "Device guide",
+    "keys": "electronics,electronic devices,catalog,what do you sell,products",
+    "question": "Which electronics can I ask about?",
+    "answer": "Ask about phones, computers, TVs, audio, gaming, cameras, Wi-Fi, smart homes, kitchen and laundry appliances, power or accessories. Tell me a product and budget. Staff must confirm inventory."
+  }
+]

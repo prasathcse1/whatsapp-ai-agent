@@ -555,3 +555,25 @@ th {
     min-width: 100px;
   }
 }
+
+.company-chat {width:100%;max-width: 980px; margin: 0 auto; padding: 0 0 14px; overflow: hidden}
+.cc-bar, .company-chat form {display:flex; align-items:center; gap:12px}
+.cc-bar {padding:16px 20px; border-bottom:1px solid var(--line); overflow-wrap:anywhere}
+.cc-bar button {margin-left:auto}
+.company-chat small {display:block; font-size:12px; margin-top:3px}
+.cc-icon {display:grid; place-items:center; width:42px; height:42px; border-radius:14px; color:#087761; background:#ddf6ed; flex:none}
+.cc-icon svg {width:24px; height:24px}
+.cc-log {height:clamp(340px,calc(100dvh - 425px),720px); overflow:auto; background:linear-gradient(#f5faf8,#fff); padding:20px}
+.cc-welcome {max-width:440px; margin:auto; min-height:100%; display:flex;flex-direction:column; justify-content:center;text-align:center}
+.cc-welcome .cc-icon {margin:0 auto; background:#0b5144;color:#baf7dc}
+.cc-welcome button {background:white; color:#126454; border:1px solid #d7e9e1; margin-top:7px; justify-content:space-between;white-space:normal; text-align:left; overflow-wrap:anywhere}
+.cc-welcome button:hover {background:#edf8f3}
+.cc-turn {display:flex;flex-direction:column;gap:12px;margin-bottom:16px}
+.cc-turn > div {max-width:82%; width:fit-content; padding:12px 16px; background:#edf5f1; border-radius:16px 16px 16px 3px; white-space:pre-wrap; overflow-wrap:anywhere}
+.cc-turn > div:first-child {align-self:flex-end; background:#086955; color:white;border-radius:16px 16px 3px 16px}
+.company-chat form {border:1px solid #b8d7ce; margin:8px 20px; border-radius:16px; padding:6px 10px}
+.company-chat form:focus-within {box-shadow:0 0 0 2px #94d6c6}
+.company-chat textarea {border:none;outline:none;resize:none;font-size:15px}
+.company-chat form button {padding:11px;border-radius:50%}
+.company-chat > small {text-align:center;padding:0 10px}
+@media(max-width:600px){.cc-bar{padding:12px;gap:8px}.cc-bar .cc-icon{display:none}.cc-log{padding:12px}.company-chat form{margin:8px}.cc-turn > div{max-width:95%}}

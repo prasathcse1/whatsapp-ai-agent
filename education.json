@@ -1,0 +1,302 @@
+[
+  {
+    "question": "How do I apply for admission?",
+    "answer": "Tell the admissions team your intended course, current qualification and preferred intake. Ask for the official application link and document checklist before submitting anything.",
+    "category": "Education · Admissions"
+  },
+  {
+    "question": "What are the eligibility criteria?",
+    "answer": "Eligibility depends on the program, prior qualifications and sometimes entrance scores. Which course and level are you considering?",
+    "category": "Education · Admissions"
+  },
+  {
+    "question": "What documents are required for admission?",
+    "answer": "Ask for the program checklist. Academic records, identification and a photograph are common requirements. Do not send identity documents in this chat.",
+    "category": "Education · Admissions"
+  },
+  {
+    "question": "What is the last date to apply?",
+    "answer": "Application deadlines vary by intake. Please confirm the closing date for your program with admissions.",
+    "category": "Education · Admissions"
+  },
+  {
+    "question": "Do I need an entrance exam?",
+    "answer": "Some programs require an entrance test or interview. Ask admissions which selection process applies to your course.",
+    "category": "Education · Admissions"
+  },
+  {
+    "question": "Can international students apply?",
+    "answer": "Confirm qualification equivalence, language requirements and the international admissions process directly with the institution.",
+    "category": "Education · Admissions"
+  },
+  {
+    "question": "Can I transfer credits from another college?",
+    "answer": "Ask for a credit evaluation using your transcript and course descriptions. Acceptance depends on the receiving institution.",
+    "category": "Education · Admissions"
+  },
+  {
+    "question": "How do I check my application status?",
+    "answer": "Use the official applicant portal or contact admissions with your reference. This chat cannot access individual application records.",
+    "category": "Education · Admissions"
+  },
+  {
+    "question": "Can I change my course after admission?",
+    "answer": "Ask the academic office about change deadlines, seat availability and credit or fee differences before switching.",
+    "category": "Education · Admissions"
+  },
+  {
+    "question": "What are the course fees?",
+    "answer": "Please specify the course and intake. Request a written fee breakdown covering tuition, registration, materials and exam charges. No verified fee schedule is loaded here.",
+    "category": "Education · Fees"
+  },
+  {
+    "question": "Can I pay fees in installments?",
+    "answer": "Ask the accounts team for confirmed instalment dates, eligibility and any extra charges before paying.",
+    "category": "Education · Fees"
+  },
+  {
+    "question": "Are scholarships available?",
+    "answer": "Scholarships can depend on academic merit, financial need or program criteria. Ask for the current eligibility rules, documents and application deadline.",
+    "category": "Education · Fees"
+  },
+  {
+    "question": "What is the cancellation and refund policy?",
+    "answer": "Check the written refund policy for your intake before enrolling. Ask how withdrawal dates affect deductions and processing times.",
+    "category": "Education · Fees"
+  },
+  {
+    "question": "How can I pay my tuition fees?",
+    "answer": "Use only a payment channel confirmed by the institution and keep the receipt. Never share a password, PIN or OTP here.",
+    "category": "Education · Fees"
+  },
+  {
+    "question": "How do I obtain a fee receipt?",
+    "answer": "Check the student portal payment history or ask accounts for a receipt using the payment reference.",
+    "category": "Education · Fees"
+  },
+  {
+    "question": "What courses are available?",
+    "answer": "I can explain programming, data science, business, language and other study paths. For confirmed course availability, tell admissions your interests and preferred level.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "How do I choose a course after 12th?",
+    "answer": "Start with your favourite subjects, strengths and career interests. Compare entry requirements, course content, practical work and total costs. Which subjects did you study?",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "Diploma or degree: what is the difference?",
+    "answer": "A diploma often focuses on practical skills in a specific area. A degree generally includes broader academic foundations. Check recognition and progression options before deciding.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "How long is the course duration?",
+    "answer": "Duration depends on the program and study mode. Ask for the number of terms, weekly hours, project period and expected completion date.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "Which programming language should a beginner learn?",
+    "answer": "Python is a practical starting point for automation and data projects. JavaScript is useful for interactive websites. Choose one and build a small project.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "How do I learn Python from scratch?",
+    "answer": "Start with variables, conditions, loops and functions. Then practise lists, dictionaries and files by building a small expense tracker.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "What is Java programming?",
+    "answer": "Java is a programming language used for backend applications and other software. Start with classes, methods, collections and exception handling.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "What is full stack web development?",
+    "answer": "Full stack development covers the browser interface, server APIs and databases. Build a simple website that saves and retrieves records to practise all three.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "How do I start data science?",
+    "answer": "Learn spreadsheets, basic statistics, SQL and Python. Practise cleaning a dataset, visualising patterns and explaining your conclusions.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "What is the difference between AI and machine learning?",
+    "answer": "Artificial intelligence covers systems that perform tasks such as planning or recognition. Machine learning is a part of AI that learns patterns from data.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "What is cloud computing?",
+    "answer": "Cloud computing provides computing resources such as servers and storage over a network. Learn basic networking, access permissions and cost controls first.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "How can I learn cybersecurity?",
+    "answer": "Begin with networking, operating systems and secure coding. Practise defensive skills only in authorised training labs.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "How do I learn SQL and databases?",
+    "answer": "Practise SELECT, filtering, joins and grouping on sample tables. Then learn keys, constraints and transactions.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "How can I improve spoken English?",
+    "answer": "Speak for a few minutes daily on familiar topics, record yourself and review one improvement at a time. Practise conversations with a partner.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "What is digital marketing?",
+    "answer": "Digital marketing uses channels such as search, social media and email to reach audiences. Learn audience research, content creation and measurement.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "What is the difference between BCA and BSc Computer Science?",
+    "answer": "BCA commonly emphasises application development. BSc Computer Science often includes more theory and mathematics. Compare the actual syllabi and projects.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "How do I choose an MBA specialisation?",
+    "answer": "Compare finance, marketing, operations and human resources against your interests and target roles. Review electives, internships and alumni outcomes.",
+    "category": "Education · Courses"
+  },
+  {
+    "question": "Are classes online or offline?",
+    "answer": "Ask which delivery modes your course supports. Compare travel time, live interaction, lab access and recording availability.",
+    "category": "Education · Classes"
+  },
+  {
+    "question": "What are the class timings and batch schedule?",
+    "answer": "Please specify your course, preferred days and time zone. The coordinator can confirm the current timetable and start date.",
+    "category": "Education · Classes"
+  },
+  {
+    "question": "Are weekend or evening batches available?",
+    "answer": "Tell the coordinator your course and available days. Weekend or evening places need confirmation.",
+    "category": "Education · Classes"
+  },
+  {
+    "question": "Can I attend a demo class?",
+    "answer": "Ask the program coordinator whether a trial class is available for the subject and level you want.",
+    "category": "Education · Classes"
+  },
+  {
+    "question": "Are recorded lectures available?",
+    "answer": "Check whether your course provides recordings, how long access lasts and whether downloads are permitted.",
+    "category": "Education · Classes"
+  },
+  {
+    "question": "What is the minimum attendance requirement?",
+    "answer": "Check the current academic handbook for attendance rules and exam eligibility. Ask your department about approved absences.",
+    "category": "Education · Classes"
+  },
+  {
+    "question": "How do I get study materials?",
+    "answer": "Check the course portal, syllabus and reading list. Ask your instructor which materials are required and whether they are included in the fees.",
+    "category": "Education · Classes"
+  },
+  {
+    "question": "What should I do if I miss a class?",
+    "answer": "Check posted notes, ask about recordings or makeup sessions and confirm any missed assignment deadlines.",
+    "category": "Education · Classes"
+  },
+  {
+    "question": "How do I contact a teacher for doubts?",
+    "answer": "Use the course discussion forum or official office hours. Include the topic, what you tried and the specific step you find difficult.",
+    "category": "Education · Classes"
+  },
+  {
+    "question": "How should I prepare for exams?",
+    "answer": "List topics by importance and confidence. Practise recalling answers without notes, solve timed questions and revisit mistakes.",
+    "category": "Education · Exams"
+  },
+  {
+    "question": "How can I create a study timetable?",
+    "answer": "Break your syllabus into weekly goals. Alternate focused study sessions with breaks, practise past questions and reserve time for revision.",
+    "category": "Education · Exams"
+  },
+  {
+    "question": "When is the exam date?",
+    "answer": "Check the latest official examination timetable for your course and semester. Confirm the reporting time and venue before travelling.",
+    "category": "Education · Exams"
+  },
+  {
+    "question": "Where can I check my results?",
+    "answer": "Use the official student portal or contact the exam office. I cannot retrieve private marks or grades.",
+    "category": "Education · Exams"
+  },
+  {
+    "question": "How do I submit assignments?",
+    "answer": "Read the submission instructions, file format and deadline. Upload through the approved portal and keep the submission confirmation.",
+    "category": "Education · Exams"
+  },
+  {
+    "question": "Can I retake a failed exam?",
+    "answer": "Ask the exam office about supplementary exam registration, deadlines, fees and limits on attempts.",
+    "category": "Education · Exams"
+  },
+  {
+    "question": "How do I request revaluation?",
+    "answer": "Check the examination office notice for eligible subjects, the application procedure and the deadline for review.",
+    "category": "Education · Exams"
+  },
+  {
+    "question": "Will I receive a certificate after completion?",
+    "answer": "Confirm the certificate issuer, completion requirements and assessment criteria with the institution. A certificate is not guaranteed by this chat.",
+    "category": "Education · Exams"
+  },
+  {
+    "question": "Do you provide placement assistance?",
+    "answer": "Ask the placement cell about resume support, interview practice and recruiter events. Placement assistance does not guarantee employment.",
+    "category": "Education · Careers"
+  },
+  {
+    "question": "Are internships available?",
+    "answer": "Ask the placement cell which employers are accepting applications, what skills are required and whether the internship is paid.",
+    "category": "Education · Careers"
+  },
+  {
+    "question": "How do I prepare a student resume?",
+    "answer": "Include education, relevant skills and two or three projects. Describe your own contribution and measurable results where available.",
+    "category": "Education · Careers"
+  },
+  {
+    "question": "How do I prepare for a job interview?",
+    "answer": "Review the role, practise explaining your projects and prepare examples of problem solving and teamwork. Try a mock interview.",
+    "category": "Education · Careers"
+  },
+  {
+    "question": "How do I choose a final year project?",
+    "answer": "Choose a specific problem with a realistic scope, accessible data and a way to evaluate results. Agree on milestones with your supervisor.",
+    "category": "Education · Careers"
+  },
+  {
+    "question": "How do I access the student portal?",
+    "answer": "Use the institution's official portal link. For login problems use its recovery option or contact IT support. Never share login codes here.",
+    "category": "Education · Support"
+  },
+  {
+    "question": "Is hostel accommodation available?",
+    "answer": "Ask the accommodation office about vacancies, charges, meal plans and application dates for your intake.",
+    "category": "Education · Support"
+  },
+  {
+    "question": "Do you provide transport facilities?",
+    "answer": "Ask the transport office to confirm available routes, stops, timings and charges for your area.",
+    "category": "Education · Support"
+  },
+  {
+    "question": "What library facilities are available?",
+    "answer": "Check with the library about opening hours, borrowing limits, digital resources and remote access.",
+    "category": "Education · Support"
+  },
+  {
+    "question": "How can I request accessibility support?",
+    "answer": "Contact student support early to discuss accessible materials, classroom arrangements and assessment accommodations privately.",
+    "category": "Education · Support"
+  },
+  {
+    "question": "Can I speak to an admissions counsellor?",
+    "answer": "Select a course or study area and prepare your questions about eligibility, costs and career goals. Use the institution's official admissions channel to arrange a conversation.",
+    "category": "Education · Support"
+  }
+]

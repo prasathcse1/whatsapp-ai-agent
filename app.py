@@ -340,12 +340,15 @@ class Queue(Protocol):
 
 provider = Simulated()
 engine = Local()
+electronics_business = None
 tools: Tools = action
 indexes = {}
 
 
 def rebuild(d, b):
-    return Index(rows(d, "select * from knowledge where b=? and enabled=1", b))
+    index = Index(rows(d, "select * from knowledge where b=? and enabled=1", b))
+    index.electronics = b == electronics_business
+    return index
 
 
 def accept(d, b, c, q, key):
@@ -820,6 +823,20 @@ async def test_question(x: Text, s=A):
     return await asyncio.to_thread(
         engine.answer, await read(profile, b), indexes[b], {}, x.text
     )
+
+
+class CompanyQuestion(Text):
+    workspace: int
+    previous: str = Field("", max_length=3000)
+
+
+@app.post("/api/company-chat")
+async def company_chat(x: CompanyQuestion, s=A):
+    from company_chat import answer
+    b = s["b"]
+    check(x.workspace == b, "Workspace changed. Refresh before continuing.", 409)
+    return await asyncio.to_thread(answer, await read(profile, b), indexes[b],
+                                   x.text.strip(), x.previous)
 
 
 def parse(data, name, contacts):

@@ -14,6 +14,9 @@ class Engine(Protocol):
 class Index:
     def __init__(self, items):
         self.items = items
+        self.electronics = False
+        self.appliances = any(i.get("category") == "Appliances" for i in items)
+        self.education = any(i.get("category", "").startswith("Education · ") for i in items)
         if items:
             self.v = TfidfVectorizer(token_pattern=r"(?u)\b\w+\b", sublinear_tf=True)
             self.m = self.v.fit_transform(
@@ -86,6 +89,36 @@ class Local:
             query += " " + hints + " " + subject
         item, score = k.search(query)
         hit = score >= float(p["threshold"]) and item
+        source = "index"
+        electronics = getattr(k, "electronics", False)
+        if (electronics and intent not in ("human", "appointment", "complaint", "lead", "farewell", "greeting")
+                and "reference" not in t and "i prefer" not in t):
+            from electronics import lookup
+            item, score = lookup(k, t, topic, intent)
+            hit = bool(item) and score >= float(p["threshold"])
+            if intent not in ("hours", "location") or hit:
+                intent = "product" if hit else "unknown"
+        if getattr(k, "appliances", False) and intent not in (
+            "human", "complaint", "appointment", "farewell"
+        ) and "reference" not in t and "i prefer" not in t:
+            from electronics import appliance_lookup
+            item, score = appliance_lookup(k, t)
+            hit = bool(item) and score >= float(p["threshold"])
+            if hit:
+                intent = "product"
+                electronics = True
+            elif intent not in ("greeting", "hours", "location", "lead"):
+                intent = "unknown"
+        if getattr(k, "education", False) and intent not in (
+            "human", "complaint", "farewell", "greeting", "appointment"
+        ) and "reference" not in t and "i prefer" not in t:
+            item, score = education_lookup(k, t)
+            hit = bool(item) and score >= float(p["threshold"])
+            if hit:
+                intent = "product"
+                electronics = True
+            elif intent not in ("hours", "location", "lead"):
+                intent = "unknown"
         if hit and intent == "unknown":
             intent = "product"
         action = ""
@@ -127,6 +160,9 @@ class Local:
             reply = "I’ve noted your preference."
         elif hit:
             reply = item["answer"]
+            if electronics:
+                from electronics import select_answer
+                reply, source = select_answer(q, reply)
             state["topic"] = item["question"]
         elif intent == "product":
             reply = p["products"]
@@ -141,6 +177,7 @@ class Local:
         if p["style"] == "Warm":
             reply = "👋 " + reply if intent == "greeting" else reply
         return dict(
+            source=source,
             intent=intent,
             reply=reply,
             action=action,
@@ -149,3 +186,31 @@ class Local:
             retrieved=item if hit else None,
             ms=round((time.perf_counter() - start) * 1000, 2),
         )
+
+
+def education_lookup(index, text):
+    text = text.casefold()
+    for row in index.items:
+        if text == row["question"].casefold():
+            return row, 1.0
+    for pattern, topic in [
+        ("scholarships?|financial aid", "scholarships"),
+        ("install?ments?|emi", "installments"),
+        ("refunds?|cancellation", "refund policy"),
+        ("fees?|cost|pricing|price|how much|tuition", "course fees"),
+        ("documents?|paperwork", "documents admission"),
+        ("eligibility|eligible", "eligibility criteria"),
+        ("deadline|last date", "last date apply"),
+        ("apply|admissions?|enroll?ment", "apply admission"),
+        ("placements?|job guarantee", "placement assistance"),
+        ("certificates?|certification", "certificate completion"),
+        ("courses available|courses do you offer|list of courses|courses", "courses available"),
+    ]:
+        if re.search(r"\b(?:" + pattern + r")\b", text):
+            return index.search(topic)
+    words = [w for w in re.findall(r"\w+", text) if w not in
+             "what when where how do does can i you your my a the which is are me about tell for to in".split()]
+    if not words:
+        return {}, 0
+    row, score = index.search(" ".join(words))
+    return (row, score) if set(words).intersection(re.findall(r"\w+", row["question"].lower())) else ({}, 0)
