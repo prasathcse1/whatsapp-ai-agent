@@ -1,0 +1,31 @@
+business,category,question,answer
+1,Admissions,What are the Python prerequisites?,Beginners can start with basic computer skills. No programming experience is required.
+1,Schedule,Are there weekend batches?,Our Saturday workshop runs from 10 am to noon by prior registration.
+1,Learning,Do you offer online classes?,The online track includes live video sessions and weekly practice exercises.
+1,Learning,How long is the Python course?,The Python course lasts eight weeks with two sessions each week.
+1,Learning,What is in the syllabus?,We cover Python basics plus functions and files followed by a SQLite project.
+1,Learning,Do I need a laptop?,Bring a laptop with Python 3 installed or request a lab computer in advance.
+1,Payments,Can I pay in installments?,You can split tuition into two equal installments at enrolment and week four.
+1,Careers,Do you provide placement support?,We offer resume reviews and mock interviews. Employment is not guaranteed.
+1,Learning,Can I access recordings?,Registered students have access to class recordings for 30 days after the course.
+1,Admissions,Is there a trial class?,A free introductory session is held on the first Friday of each month.
+2,Shipping,How can I track my order?,Use the tracking link in your dispatch email to follow your parcel.
+2,Shipping,Do you ship internationally?,We currently deliver within India only.
+2,Returns,What is the return policy?,Unused items with original tags can be returned within seven days of delivery.
+2,Products,How do I wash my tote?,Hand wash in cold water with mild soap and dry in the shade.
+2,Products,What are the tote dimensions?,The linen tote measures 36 cm wide and 40 cm tall.
+2,Products,Which colours can I choose?,The tote collection includes indigo and natural linen.
+2,Gifts,Do you provide gift wrapping?,Select the gift wrap option at checkout to include a paper wrap and message card.
+2,Payments,Can I pay with UPI?,We accept UPI and major debit cards at checkout.
+2,Orders,Can I cancel my order?,Request cancellation before dispatch using your order number.
+2,Products,Do you customize bags?,We offer embroidered initials on orders of ten or more bags.
+3,Repairs,Can you fix a puncture?,We patch small tube punctures and inspect the tyre for debris.
+3,Workshop,How long does a tune-up take?,Allow two hours for a standard tune-up after workshop intake.
+3,Maintenance,How often should I lubricate the chain?,Check the chain weekly and lubricate after wet rides once the chain is clean and dry.
+3,Workshop,What is included in a tune-up?,A standard tune-up includes gear adjustment and brake inspection plus chain lubrication.
+3,Collection,Do you collect bikes from home?,Home collection is offered within five kilometres of our workshop on Wednesdays.
+3,Repairs,Do you service electric bikes?,We handle mechanical components only. Contact the manufacturer for battery or motor work.
+3,Workshop,Can I bring my own spare parts?,Bring your parts for a compatibility check before the mechanic starts work.
+3,Payments,Can I pay by card?,We accept cards and UPI at the workshop counter.
+3,Repairs,Do you repair children's bicycles?,We service children's bicycles including training wheels and seat adjustments.
+3,Workshop,Can I leave my bicycle overnight?,Indoor storage is provided for bicycles awaiting ordered parts.

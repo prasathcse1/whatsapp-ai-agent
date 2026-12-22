@@ -1,0 +1,151 @@
+import re, time
+from typing import Protocol
+from sklearn.feature_extraction.text import TfidfVectorizer
+
+
+class Knowledge(Protocol):
+    def search(self, q: str) -> tuple: ...
+
+
+class Engine(Protocol):
+    def answer(self, p, k, c, q) -> dict: ...
+
+
+class Index:
+    def __init__(self, items):
+        self.items = items
+        if items:
+            self.v = TfidfVectorizer(token_pattern=r"(?u)\b\w+\b", sublinear_tf=True)
+            self.m = self.v.fit_transform(
+                [
+                    i["question"]
+                    + " "
+                    + i["question"]
+                    + " "
+                    + i["answer"]
+                    + " tokenplaceholder"
+                    for i in items
+                ]
+            )
+
+    def search(self, q):
+        if not self.items:
+            return {}, 0
+        scores = (self.m @ self.v.transform([q]).T).toarray().ravel()
+        return self.items[scores.argmax()], round(float(scores.max()), 4)
+
+
+patterns = [
+    ("human", "human|representative|real person|speak to an agent"),
+    ("complaint", "complain\\w*|broken|angry|refund|damaged|not working"),
+    ("appointment", "book\\w*|appointment|schedule"),
+    ("lead", "interested|buy|enroll?|call me|sign up|contact me|purchase"),
+    ("hours", "open|close|timings?|hours|working days"),
+    ("location", "where|address|location"),
+    ("pricing", "price\\w*|fees?|cost\\w*|how much|pricing|விலை|कीमत"),
+    ("availability", "available|availability|stock|slots?"),
+    ("farewell", "bye|goodbye|see you"),
+    ("follow-up", "what about|tell me more|again|that one|my reference|repeat"),
+    ("product", "product\\w*|service\\w*|offer\\w*|course\\w*|catalog|sell"),
+    ("greeting", "hello|hi|hey|வணக்கம்|नमस्ते"),
+]
+
+
+class Local:
+    def answer(self, p, k: Knowledge, c, q):
+        start = time.perf_counter()
+        t = " ".join(q.casefold().split())
+        intent = next(
+            (a for a, b in patterns if re.search(r"(?<!\w)(" + b + r")(?!\w)", t)),
+            "unknown",
+        )
+        state = dict(c.get("state", {}))
+        for key, rx in [
+            ("name", r"my name is ([\w-]+)"),
+            ("ref", r"(?:ref(?:erence)?|order)[ #:-]+([\w-]*\d[\w-]*)"),
+            ("preference", r"i prefer ([^.!?]+)"),
+        ]:
+            m = re.search(rx, q, re.I)
+            if m:
+                state[key] = m[1][:120]
+        topic = state.get("topic", "")
+        query = t
+        if intent == "follow-up":
+            query += " " + topic
+        if intent in ("pricing", "availability"):
+            subject = re.sub(
+                r"\b(price|cost|fees|how|much|available|availability|stock)\b",
+                "",
+                topic.lower(),
+            )
+            hints = (
+                "price cost fees"
+                if intent == "pricing"
+                else "available availability stock"
+            )
+            query += " " + hints + " " + subject
+        item, score = k.search(query)
+        hit = score >= float(p["threshold"]) and item
+        if hit and intent == "unknown":
+            intent = "product"
+        action = ""
+        reply = ""
+        if intent == "greeting":
+            reply = p["welcome"]
+            for rx, lang, msg in [
+                (r"[஀-௿]", "Tamil", "வணக்கம்! எப்படி உதவலாம்?"),
+                (r"[ऀ-ॿ]", "Hindi", "नमस्ते! कैसे मदद करें?"),
+            ]:
+                if re.search(rx, t) and lang.lower() in p["languages"].lower():
+                    reply = msg
+        elif intent == "hours":
+            reply = p["hours"]
+        elif intent == "location":
+            reply = p["location"]
+        elif intent == "appointment":
+            action = "appointment"
+            reply = "Your appointment request is pending review."
+        elif intent == "complaint":
+            action = "ticket"
+            reply = "I’ve recorded a support ticket for review."
+        elif intent == "lead":
+            action = "lead"
+            reply = "I’ve saved your enquiry for our sales team."
+        elif intent == "human":
+            action = "escalate"
+            reply = "I’ve routed this conversation to our team."
+        elif intent == "farewell":
+            action = "resolve"
+            reply = "Thanks for visiting " + p["business"] + "!"
+        elif intent == "follow-up" and "reference" in t:
+            reply = (
+                "Your reference is " + state["ref"]
+                if state.get("ref")
+                else "What is your reference number?"
+            )
+        elif "i prefer" in t:
+            reply = "I’ve noted your preference."
+        elif hit:
+            reply = item["answer"]
+            state["topic"] = item["question"]
+        elif intent == "product":
+            reply = p["products"]
+        elif intent in ("pricing", "availability", "follow-up") and not topic:
+            reply = "Which product or service do you mean?"
+        if not reply:
+            action = "escalate"
+            reply = p["fallback"]
+        name = state.get("name", c.get("name", ""))
+        if name:
+            reply = name + (", " if p["style"] != "Formal" else " — ") + reply
+        if p["style"] == "Warm":
+            reply = "👋 " + reply if intent == "greeting" else reply
+        return dict(
+            intent=intent,
+            reply=reply,
+            action=action,
+            state=state,
+            score=score,
+            retrieved=item if hit else None,
+            ms=round((time.perf_counter() - start) * 1000, 2),
+        )
