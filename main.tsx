@@ -446,7 +446,9 @@ function CompanyChat({ d }) {
     setTurns([...history, {question}]);
     try {
       const {reply, source} = await api("company-chat", {
-        workspace: d.b, text: question, previous: history.at(-1)?.question || ""
+        workspace: d.b, text: question,
+        history: history.filter(t => t.reply && t.source !== "Request failed").slice(-3)
+          .map(t => ({question: t.question.slice(0,600), reply: t.reply!.slice(0,900)}))
       });
       setTurns([...history, {question, reply, source}]);
     } catch (error) {
@@ -472,7 +474,9 @@ function CompanyChat({ d }) {
       </div>}
       {turns.map((turn,i) => <div key={i} className="cc-turn">
         <div>{turn.question}</div>
-        <div>{turn.reply || "Checking your question…"}{turn.source && <small>{turn.source}</small>}</div>
+        <div>{turn.reply ? turn.reply.split(/(\*\*[^*\n]+\*\*)/g).map((part,j) =>
+          j % 2 ? <strong key={j}>{part.slice(2,-2)}</strong> : part)
+          : "Thinking…"}{turn.source && <small>{turn.source}</small>}</div>
       </div>)}
     </div>
     <form onSubmit={e => {e.preventDefault();ask(draft)}}>

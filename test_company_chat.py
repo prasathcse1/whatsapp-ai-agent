@@ -1,5 +1,7 @@
 import os
 import company_chat
+from engine import Index
+from types import SimpleNamespace
 from test_app import run, post, get
 
 
@@ -29,3 +31,22 @@ def test_company_chat(run, monkeypatch):
         await post(c,"logout")
         assert (await c.post("/api/company-chat",json={"workspace":b,"text":"Hello"})).status_code==401
     run(case)
+
+
+def test_conversational_follow_up(monkeypatch):
+    index = Index([dict(category="Appliances", question="Which refrigerator fridge?",
+                        answer="Compare litres and freezer space.")])
+    calls = []
+    def chat(url, **kwargs):
+        calls.append(kwargs["json"]["messages"])
+        return SimpleNamespace(raise_for_status=lambda: None,
+                               json=lambda: {"message": {"content": "Consider freezer space."}})
+    monkeypatch.setattr(company_chat.httpx, "post", chat)
+    history = [SimpleNamespace(question="Which fridge?", reply="How many people?")]
+    result = company_chat.answer({"threshold": .22}, index, "Five people", "", history)
+    assert result["reply"] == "Consider freezer space."
+    assert [m["content"] for m in calls[0][1:]] == ["Which fridge?", "How many people?", "Five people"]
+    company_chat.answer({"threshold": .22}, index, "Explain a compressor", "")
+    assert len(calls[1]) == 2
+    assert company_chat.answer({"threshold": .22}, index, "Do you sell phones?", "")["source"] == "Unverified"
+    assert len(calls) == 2

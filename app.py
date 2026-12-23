@@ -825,9 +825,15 @@ async def test_question(x: Text, s=A):
     )
 
 
+class ChatTurn(BaseModel):
+    question: str = Field(max_length=600)
+    reply: str = Field(max_length=900)
+
+
 class CompanyQuestion(Text):
     workspace: int
     previous: str = Field("", max_length=3000)
+    history: list[ChatTurn] = Field(default_factory=list, max_length=3)
 
 
 @app.post("/api/company-chat")
@@ -836,7 +842,7 @@ async def company_chat(x: CompanyQuestion, s=A):
     b = s["b"]
     check(x.workspace == b, "Workspace changed. Refresh before continuing.", 409)
     return await asyncio.to_thread(answer, await read(profile, b), indexes[b],
-                                   x.text.strip(), x.previous)
+                                   x.text.strip(), x.previous, x.history)
 
 
 def parse(data, name, contacts):
